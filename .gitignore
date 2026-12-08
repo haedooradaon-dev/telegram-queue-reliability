@@ -1,0 +1,11 @@
+.env
+.runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.pid
+*.lock
+dist/
+build/
+*.egg-info/

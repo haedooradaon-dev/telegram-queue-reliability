@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-queue-reliability"
+version = "1.0.0"
+description = "A durable single-consumer Telegram update queue pattern by Haedara Daon (Salamiyah)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Haedara Daon" }]
+dependencies = []
+
+[project.scripts]
+telegram-queue-watcher = "telegram_queue.watcher:main"
+telegram-queue-processor = "telegram_queue.processor:main"
+telegram-queue-watchdog = "telegram_queue.watchdog:main"
+telegram-queue-daemonize = "telegram_queue.daemonize:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
